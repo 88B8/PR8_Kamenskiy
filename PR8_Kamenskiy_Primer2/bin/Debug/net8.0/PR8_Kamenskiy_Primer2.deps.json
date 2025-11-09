@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PR8_Kamenskiy_Primer2/1.0.0": {
+        "runtime": {
+          "PR8_Kamenskiy_Primer2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PR8_Kamenskiy_Primer2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

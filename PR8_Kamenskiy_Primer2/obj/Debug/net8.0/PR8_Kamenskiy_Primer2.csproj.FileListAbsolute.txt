@@ -1,0 +1,14 @@
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\bin\Debug\net8.0\PR8_Kamenskiy_Primer2.exe
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\bin\Debug\net8.0\PR8_Kamenskiy_Primer2.deps.json
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\bin\Debug\net8.0\PR8_Kamenskiy_Primer2.runtimeconfig.json
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\bin\Debug\net8.0\PR8_Kamenskiy_Primer2.dll
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\bin\Debug\net8.0\PR8_Kamenskiy_Primer2.pdb
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\PR8_Kamenskiy_Primer2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\PR8_Kamenskiy_Primer2.AssemblyInfoInputs.cache
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\PR8_Kamenskiy_Primer2.AssemblyInfo.cs
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\PR8_Kamenskiy_Primer2.csproj.CoreCompileInputs.cache
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\PR8_Kamenskiy_Primer2.dll
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\refint\PR8_Kamenskiy_Primer2.dll
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\PR8_Kamenskiy_Primer2.pdb
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\PR8_Kamenskiy_Primer2.genruntimeconfig.cache
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Primer2\obj\Debug\net8.0\ref\PR8_Kamenskiy_Primer2.dll

@@ -1,0 +1,14 @@
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\bin\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.exe
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\bin\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.deps.json
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\bin\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.runtimeconfig.json
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\bin\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.dll
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\bin\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.pdb
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.AssemblyInfoInputs.cache
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.AssemblyInfo.cs
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.csproj.CoreCompileInputs.cache
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.dll
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\refint\PR8_Kamenskiy_Task2_Var2.dll
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.pdb
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\PR8_Kamenskiy_Task2_Var2.genruntimeconfig.cache
+C:\Users\egobo\RiderProjects\PR8_Kamenskiy\PR8_Kamenskiy_Task2_Var2\obj\Debug\net8.0\ref\PR8_Kamenskiy_Task2_Var2.dll
